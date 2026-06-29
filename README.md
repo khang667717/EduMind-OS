@@ -139,8 +139,8 @@ EduMind OS tự động tạo tài liệu API chuẩn OpenAPI. Sau khi server kh
 Dự án có sẵn bộ unit test và integration test được viết bằng `pytest` để đảm bảo độ ổn định.
 
 ```bash
-# Đảm bảo bạn đang ở trong môi trường ảo (virtualenv)
-pip install -r requirements-dev.txt  # Hoặc cài đặt trực tiếp pytest, pytest-asyncio, httpx
+# Đảm bảo bạn đã kích hoạt môi trường ảo (source .venv/bin/activate)
+# Các thư viện test (pytest, pytest-asyncio, httpx...) đã có sẵn trong requirements.txt
 pytest tests/ -v
 ```
 
